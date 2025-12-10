@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact - YC'S POWERHOUSE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <script src="js/navbar.js"></script>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid reveal">
+        <div class="contact-card">
+          <h3>Contact Us</h3>
+          <p style="color:var(--muted)">Drop your details and we’ll get back in 24 hours.</p>
+
+          <input class="input" type="text" placeholder="Name" id="contactName" required>
+          <input class="input" type="email" placeholder="Email" id="contactEmail" required style="margin-top:10px">
+          <textarea class="input" placeholder="Message" id="contactMessage" style="margin-top:10px;min-height:120px"></textarea>
+
+          <div style="margin-top:12px;display:flex;gap:10px">
+            <button class="btn-primary" id="sendContact">Send Message</button>
+            <button class="btn-secondary" onclick="openJoin()">Join</button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Visit Us</h3>
+          <p style="color:var(--muted)">Vratesh Housing Society, Shahunagar, MIDC, Chinchwad, Pimpri-Chinchwad, Maharashtra 411019, India</p>
+          <p style="color:var(--muted);margin-top:8px">Open: Mon–Sat • 5:00 AM – 11:00 PM</p>
+          <div style="margin-top:12px">
+            <a href="https://wa.me/91XXXXXXXXXX" class="btn-secondary">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">© YC'S POWERHOUSE 2025</footer>
+  <script src="js/main.js"></script>
+
+  <script>
+    // Simple front-end validation & fake send for demo
+    document.getElementById('sendContact')?.addEventListener('click', () => {
+      const name = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const msg = document.getElementById('contactMessage').value.trim();
+      if(!name || !email || !msg){
+        alert('Please complete all fields.');
+        return;
+      }
+      alert('Thanks! We received your message — demo only.');
+      document.getElementById('contactName').value='';
+      document.getElementById('contactEmail').value='';
+      document.getElementById('contactMessage').value='';
+    });
+  </script>
+</body>
+</html>

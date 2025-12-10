@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>YC'S POWERHOUSE GYM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <script src="js/navbar.js"></script>
+
+  <header class="hero">
+    <div class="hero-grid container">
+      <div class="hero-left">
+        <div class="eyebrow reveal">LIMITED TIME</div>
+        <h2 class="reveal">Unleash Your Power at <span style="display:inline-block">YC'S POWERHOUSE</span></h2>
+        <p class="reveal">We combine cutting-edge equipment, expert trainers, and tailored programs to help you reach your fitness goals faster.</p>
+        <div class="hero-actions reveal">
+          <button class="btn-primary" onclick="openJoin()">Get Free Session</button>
+          <a href="pricing.html"><button class="btn-secondary">See Plans</button></a>
+        </div>
+
+        <div class="spacing"></div>
+        <div class="features-grid reveal">
+          <div class="feature">
+            <h4>Performance Center</h4>
+            <p class="muted">Olympic rigs, turf, and cardio arena.</p>
+          </div>
+          <div class="feature">
+            <h4>Nutrition & Coaching</h4>
+            <p class="muted">Personalized macros & recovery.</p>
+          </div>
+          <div class="feature">
+            <h4>Community</h4>
+            <p class="muted">Group performance classes & events.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="media">
+          <img src="assets/img/img1.jpg" alt="Gym interior" loading="lazy">
+        </div>
+        <div class="stats">
+          <div class="stat">500+ Members</div>
+          <div class="stat">10 Trainers</div>
+          <div class="stat">50 Classes / wk</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section reveal">
+    <div class="container center">
+      <h3>Programs Designed for Results</h3>
+      <p style="color:var(--muted);max-width:800px;margin:8px auto 24px">From powerlifting to functional conditioning — choose a path that's built to last.</p>
+      <div class="classes-grid reveal">
+        <div class="class-card">
+          <img src="assets/img/img2.jpg" alt="Barbell training" loading="lazy">
+          <div class="class-body">
+            <div class="tag">Strength</div>
+            <h4 style="margin-top:8px">Barbell Strength</h4>
+            <p style="color:var(--muted);font-size:14px;margin-top:8px">Coach-led 60-min sessions — train technique and PRs.</p>
+          </div>
+        </div>
+
+        <div class="class-card">
+          <img src="assets/img/img3.jpg" alt="HIIT training" loading="lazy">
+          <div class="class-body">
+            <div class="tag">Cardio</div>
+            <h4 style="margin-top:8px">HIIT & Conditioning</h4>
+            <p style="color:var(--muted);font-size:14px;margin-top:8px">Short, intense intervals for fat loss and endurance.</p>
+          </div>
+        </div>
+
+        <div class="class-card">
+          <img src="assets/img/img4.jpg" alt="Mobility session" loading="lazy">
+          <div class="class-body">
+            <div class="tag">Recovery</div>
+            <h4 style="margin-top:8px">Mobility & Stretch</h4>
+            <p style="color:var(--muted);font-size:14px;margin-top:8px">Increase range of motion, reduce injury risk.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container center">
+      <h3>Meet Our Trainers</h3>
+      <p style="color:var(--muted);max-width:750px;margin:8px auto 24px">Elite coaches — proven track records & certifications.</p>
+
+      <div class="trainers-grid reveal">
+        <div class="trainer">
+          <img src="assets/img/trainer1.jpg" alt="Trainer Arjun" loading="lazy">
+          <div style="padding:12px">
+            <h4>Arjun Patel</h4>
+            <p style="color:var(--muted);font-size:14px">Strength & conditioning specialist</p>
+          </div>
+        </div>
+
+        <div class="trainer">
+          <img src="assets/img/trainer2.jpg" alt="Trainer Sara" loading="lazy">
+          <div style="padding:12px">
+            <h4>Sara Khan</h4>
+            <p style="color:var(--muted);font-size:14px">HIIT & athletic conditioning</p>
+          </div>
+        </div>
+
+        <div class="trainer">
+          <img src="assets/img/trainer3.jpg" alt="Trainer Rohit" loading="lazy">
+          <div style="padding:12px">
+            <h4>Rohit Verma</h4>
+            <p style="color:var(--muted);font-size:14px">Mobility & recovery coach</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container center">
+      <h3>Memberships</h3>
+      <p style="color:var(--muted);max-width:700px;margin:8px auto 24px">Simple pricing. No surprises. Upgrade any time.</p>
+
+      <div class="pricing-grid reveal">
+        <div class="plan">
+          <div class="badge">Basic</div>
+          <h4 style="margin-top:12px">₹XX9 / month</h4>
+          <p style="color:var(--muted);margin-top:8px">Access to gym + group classes</p>
+          <div style="margin-top:14px"><button class="btn-secondary" onclick="openJoin()">Choose</button></div>
+        </div>
+
+        <div class="plan popular">
+          <div class="badge">Most Popular</div>
+          <h4 style="margin-top:12px;color:#fff">₹XX19 / month</h4>
+          <p style="color:var(--muted);margin-top:8px">Includes PT discounts & nutrition</p>
+          <div style="margin-top:14px"><button class="btn-primary" onclick="openJoin()">Choose</button></div>
+        </div>
+
+        <div class="plan">
+          <div class="badge">Elite</div>
+          <h4 class="price" style="margin-top:12px">₹XX99 / month</h4>
+          <p style="color:var(--muted);margin-top:8px">Unlimited PT sessions & premium perks</p>
+          <div style="margin-top:14px"><button class="btn-secondary" onclick="openJoin()">Choose</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container center">
+      <h3>Ready to start?</h3>
+      <p style="color:var(--muted);max-width:700px;margin:8px auto 12px">Get a free trial session — no card required.</p>
+      <button class="btn-primary" onclick="openJoin()">Get Free Session</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div style="display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap">
+        <div>© <strong>YC'S POWERHOUSE</strong> 2025</div>
+        <div style="color:var(--muted)">|</div>
+        <div  style="color:var(--muted)">Follow us: <a href="https://www.instagram.com/ycs_powerhouse_gym/"> Instagram</a> • YouTube • Facebook</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

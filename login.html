@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login - YC'S POWERHOUSE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <script src="js/navbar.js"></script>
+
+  <div class="join-container reveal" style="margin-top:100px">
+    <h2>Welcome Back</h2>
+    <div style="margin-top:8px;color:var(--muted)">Log in to manage your sessions & bookings</div>
+
+    <div style="margin-top:18px">
+      <div class="input-box">
+        <input placeholder="Email" class="input" type="email" id="loginEmail" />
+      </div>
+      <div class="input-box">
+        <input placeholder="Password" type="password" class="input" id="loginPass" />
+      </div>
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <a href="#" style="color:var(--muted);font-size:14px">Forgot?</a>
+      </div>
+      <div style="margin-top:12px;display:flex;gap:8px">
+        <button class="btn-primary" onclick="alert('Demo login — no backend')">Sign In</button>
+        <a href="pricing.html"><button class="btn-secondary" style="margin-left:8px" onclick="openJoin()">Join</button></a>
+      </div>
+
+      <div style="margin-top:12px;text-align:center;color:var(--muted)">
+        Don't have an account? <button class="btn-secondary" style="padding:6px 10px;margin-left:6px" onclick="openJoin()">Create one</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
